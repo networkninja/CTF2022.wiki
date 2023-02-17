@@ -1,4 +1,3 @@
-# Challenge 1:
 **Level**: Easy
 **Sudo Rule**: `localuser1    ALL=(ALL) NOPASSWD: /bin/su *, !/bin/su root`
 
