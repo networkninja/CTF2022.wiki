@@ -1,4 +1,3 @@
-# Challenge 2:
 **Level**: Easy
 **Sudo Rule**: `localuser2    ALL=(ALL) NOPASSWD: /bin/cp`
 
