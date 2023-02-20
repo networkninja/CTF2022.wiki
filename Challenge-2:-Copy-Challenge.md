@@ -12,3 +12,6 @@ sudo cp
 id
 mv /tmp/cp /bin/cp
 ```
+
+<video src="https://user-images.githubusercontent.com/1770209/220161127-14af6228-97c5-468c-9513-16ac0135f6ae.mp4" controls="controls" style="max-width: 730px;">
+</video>
